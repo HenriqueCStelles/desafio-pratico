@@ -1,0 +1,16 @@
+{
+  "translation": {
+    "Entrar": "Sign in",
+    "Senha": "Password",
+    "ENVIAR": "SIGN IN",
+    "ESQUECI MINHA SENHA": "FORGOT MY PASSWORD",
+    "Bem-vindo(a)": "Welcome",
+    "Carregando": "Loading",
+    "SAIR": "SIGN OUT",
+    "Email ou senha incorretos! Tente Novamente.": "Invalid email or password. Please try again.",
+    "Português(BR)": "Portuguese(BR)",
+    "Inglês(GB)": "English(GB)",
+    "Inglês(US)": "English(US)",
+    "Espanhol(ES)": "Spanish(ES)"
+  }
+}
